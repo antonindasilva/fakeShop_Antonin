@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.bg-prix{
+    background-color: black;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.w-20{
+    width: 20%;
+}
+
+.w-30{
+    width: 30%;
+}
+
+.w-40{
+    width: 40%;
+}
+
+.align-center{
+    align-items: center;
+}
+
+.card{
+   background-color: rgb(205, 203, 203); 
+   color: black;
+   border-radius: 20px;
+   padding: 12px;
+}
+
+.white{
+    color: white;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.pr-12{
+    padding-right: 12px;
+}
+
+.gap-16{
+    gap: 16px;
+}
+
+.container-1200{
+    max-width: 1200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
